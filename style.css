@@ -1,0 +1,77 @@
+﻿* { box-sizing: border-box }
+[hidden] { display:none !important }
+#error:empty { display:none }
+body {
+  margin:0;
+  color:#282044;
+  font:16px/1.5 "Segoe UI", system-ui, sans-serif;
+  background:radial-gradient(circle at 10% 10%, #eee8ff, transparent 50%), #f7f7fc;
+}
+main { min-height:100vh; min-height:100svh; display:grid; place-items:center; padding:32px }
+section { background:white; border-radius:22px; padding:26px; box-shadow:0 8px 35px #3624760b }
+#login {
+  width:min(100%,1000px);
+  padding:0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:0 24px 70px #4328791a, 0 2px 8px #43287908;
+}
+.hero {
+  padding:46px clamp(30px,4vw,60px);
+  color:white;
+  background:radial-gradient(ellipse at bottom right,#4144ac,transparent 72%),#151b40;
+}
+strong { display:flex; align-items:center; gap:12px; font-size:21px; letter-spacing:-.5px }
+b { background:#7066ef; color:white; font:bold 18px/40px monospace; width:40px; text-align:center; border-radius:11px }
+h1,h2 { margin:0; font-size:clamp(30px,3vw,38px); letter-spacing:-1.4px; line-height:1.15 }
+h1 { margin-top:52px; font-size:clamp(32px,3.4vw,46px) }
+p { margin:10px 0 0; color:#626a80 }
+.hero p { color:#d5daf5; max-width:345px; line-height:1.6 }
+.editor { margin-top:34px; border:1px solid #ffffff38; background:#111634bd; border-radius:14px; font:14px/1.8 Consolas,monospace }
+.bar { color:#cad0f6; padding:9px 18px; border-bottom:1px solid #ffffff21; font-size:12px }
+.bar i { display:inline-block; width:9px; height:9px; border-radius:50%; background:#ff8787; box-shadow:16px 0 #ffd580,32px 0 #79e6c5; margin-right:52px }
+pre { padding:16px 20px; margin:0; font:inherit; white-space:pre-wrap }
+pre span { color:#75dfdc }
+form { align-self:center; padding:54px clamp(35px,5vw,76px) }
+form p { margin-bottom:34px }
+label { display:block; font-size:14px; font-weight:600; margin:21px 0 8px }
+input,button { font:inherit; border-radius:11px }
+input { width:100%; padding:14px 16px; border:1px solid #d9d6e5; color:inherit }
+input::placeholder { color:#827f94 }
+:focus-visible { outline:3px solid #a18af6; outline-offset:2px }
+button { cursor:pointer; border:0; background:#5046d9; color:white; font-weight:600; padding:11px 18px }
+button:hover { background:#5030ba }
+.field { position:relative }
+#password { padding-right:54px }
+#toggle { position:absolute; inset:4px 4px 4px auto; display:grid; place-items:center; background:white; color:#69657d; padding:12px }
+#toggle:hover { color:#5046d9 }
+#password::-ms-reveal { display:none }
+.eye { width:17px; height:17px; border:2px solid; border-radius:75% 0; transform:rotate(45deg); display:grid; place-items:center }
+.eye::before { content:""; width:6px; height:6px; background:currentColor; border-radius:50% }
+#toggle[aria-pressed=true] .eye::after { content:""; position:absolute; width:25px; height:2px; background:currentColor; box-shadow:0 1px white }
+button[type=submit] { display:block; font-size:18px; width:100%; padding:15px; margin-top:32px; box-shadow:0 6px 14px #5046d930 }
+#error { margin:14px 0 0; color:#b52048 }
+#dashboard { width:min(100%,1240px); display:grid; grid-template-columns: minmax(240px,28%) minmax(0,1fr); gap:18px }
+#dashboard section:first-child { grid-column:1/-1; background:#e4dbff }
+#dashboard h2 { font-size:26px; margin-bottom:16px }
+#logout { float:right }
+nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px }
+nav button,#list button { color:#423566; background:white; font-size:14px }
+nav button:hover,#list button:hover { background:#f0ecff }
+nav button[aria-pressed=true],#list button[aria-current=true] { background:#5046d9; color:white }
+#list { padding:12px; max-height:calc(65vh + 105px); overflow:auto }
+#list button { text-align:left; width:100%; margin-bottom:4px }
+iframe { width:100%; height:65vh; border:0; border-radius:12px; background:#f7f7fc }
+@media(max-width:760px) {
+  main { padding:16px; grid-template-columns:minmax(0,1fr) }
+  #login,#dashboard { grid-template-columns: minmax(0,1fr) }
+  #login { max-width:460px }
+  .hero { padding:20px 24px }
+  .editor,.hero h1,.hero p { display:none }
+  form { padding:28px 24px 36px }
+  form p { margin-bottom:20px }
+  #list { max-height:200px }
+  section { padding:16px }
+}

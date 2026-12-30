@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lessons | Learning Portal</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div id="dashboard" hidden>
+    <section>
+      <h2>Welcome back!</h2>
+      <button id="logout">Sign out</button>
+      <button id="refresh">Refresh lessons</button>
+      <p id="status"></p>
+      <nav id="categories"></nav>
+    </section>
+    <section id="list"></section>
+    <section>
+      <h2 id="lessonTitle">Select a lesson</h2>
+      <iframe id="viewer" title="Lesson content" sandbox="allow-scripts"></iframe>
+    </section>
+  </div>
+</main>
+<script src="dashboard.js"></script>
+</body>
+</html>
