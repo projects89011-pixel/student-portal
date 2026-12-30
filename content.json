@@ -1,10 +1,5 @@
 [
   {
-    "title": "Responsive design and animation",
-    "category": "CSS",
-    "path": "lessons/css-4.html"
-  },
-  {
     "title": "Variables and types",
     "category": "JavaScript",
     "path": "lessons/javascript-1.html"
