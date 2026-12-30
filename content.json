@@ -1,10 +1,5 @@
 [
   {
-    "title": "Box model",
-    "category": "CSS",
-    "path": "lessons/css-2.html"
-  },
-  {
     "title": "Flexbox and Grid",
     "category": "CSS",
     "path": "lessons/css-3.html"
