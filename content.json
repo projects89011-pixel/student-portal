@@ -1,10 +1,5 @@
 [
   {
-    "title": "Flexbox and Grid",
-    "category": "CSS",
-    "path": "lessons/css-3.html"
-  },
-  {
     "title": "Responsive design and animation",
     "category": "CSS",
     "path": "lessons/css-4.html"
