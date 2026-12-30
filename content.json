@@ -1,10 +1,5 @@
 [
   {
-    "title": "Selectors and cascade",
-    "category": "CSS",
-    "path": "lessons/css-1.html"
-  },
-  {
     "title": "Box model",
     "category": "CSS",
     "path": "lessons/css-2.html"
