@@ -1,10 +1,5 @@
 [
   {
-    "title": "Links, media and tables",
-    "category": "HTML",
-    "path": "lessons/html-4.html"
-  },
-  {
     "title": "Selectors and cascade",
     "category": "CSS",
     "path": "lessons/css-1.html"
