@@ -5,11 +5,6 @@
     "path": "lessons/javascript-1.html"
   },
   {
-    "title": "Control flow and functions",
-    "category": "JavaScript",
-    "path": "lessons/javascript-2.html"
-  },
-  {
     "title": "DOM and events",
     "category": "JavaScript",
     "path": "lessons/javascript-3.html"
