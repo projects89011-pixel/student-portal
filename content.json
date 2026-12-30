@@ -1,10 +1,5 @@
 [
   {
-    "title": "Structure",
-    "category": "HTML",
-    "path": "lessons/html-1.html"
-  },
-  {
     "title": "Semantic HTML",
     "category": "HTML",
     "path": "lessons/html-2.html"
