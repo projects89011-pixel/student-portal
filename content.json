@@ -1,10 +1,5 @@
 [
   {
-    "title": "Semantic HTML",
-    "category": "HTML",
-    "path": "lessons/html-2.html"
-  },
-  {
     "title": "Forms and accessibility",
     "category": "HTML",
     "path": "lessons/html-3.html"
